@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motifa · Şifre</title>
+<meta name="description" content="5 harfli şifreyi sayılarla çöz. Motifa'da her gün üç yeni Türkçe bulmaca.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#4537A4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Motifa">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://cenkerarin.github.io/gunluk/oyna/sifre/">
+<meta property="og:title" content="Motifa · Şifre">
+<meta property="og:description" content="5 harfli şifreyi sayılarla çöz. Motifa'da her gün üç yeni Türkçe bulmaca.">
+<meta property="og:image" content="https://cenkerarin.github.io/gunluk/oyna/onizleme.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Motifa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6852010678, app-argument=https://cenkerarin.github.io/gunluk/oyna/sifre/">
+<link rel="icon" href="../ikon.png">
+<link rel="stylesheet" href="../oyna.css">
+</head>
+<body>
+<main>
+<img src="../ikon.png" alt="" width="96" height="96">
+<h1>Şifre</h1>
+<p>5 harfli şifreyi sayılarla çöz.</p>
+<a class="dugme" href="https://apps.apple.com/tr/app/id6852010678">App Store'da aç</a>
+<p class="soluk">Her gün üç yeni Türkçe bulmaca. iPhone için.</p>
+</main>
+<script>
+// Apple cihazında App Store'a sekme başına bir kez yönlendirir; geri dönülünce ya da sayfa yenilenince
+// yalnız düğme kalır (uygulama içi tarayıcılarda döngü olmasın). Kayıt tutulamıyorsa hiç yönlendirmez.
+(function () {
+  if (!/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)) return;
+  try {
+    if (sessionStorage.getItem('motifa-yonlendi')) return;
+    sessionStorage.setItem('motifa-yonlendi', '1');
+    if (sessionStorage.getItem('motifa-yonlendi') !== '1') return;
+  } catch (e) {
+    return;
+  }
+  location.replace('https://apps.apple.com/tr/app/id6852010678');
+})();
+</script>
+</body>
+</html>
