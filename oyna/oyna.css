@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{margin:0;background:#4537A4;color:#FFF8EC;font:18px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{min-height:100vh;min-height:100svh;max-width:420px;margin:0 auto;padding:32px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+img{border-radius:22px}
+h1{font-size:34px;line-height:1.2;margin:20px 0 8px}
+p{margin:0}
+.dugme{display:block;width:100%;margin:32px 0 20px;padding:16px 24px;border-radius:16px;background:#FFF8EC;color:#4537A4;font-weight:700;text-decoration:none}
+.dugme:focus-visible{outline:3px solid #FFC15E;outline-offset:3px}
+.soluk{color:#D9D3F2;font-size:15px}
