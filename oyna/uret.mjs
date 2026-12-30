@@ -12,6 +12,7 @@ const MODLAR = [
   ['sayi', 'Sayı', 'Günün sorusunun sayısını tahmin et'],
   ['sirala', 'Sırala', 'Günün 6 kartını doğru sıraya diz'],
   ['aci', 'Açı', 'İki ışın arasındaki açıyı derece olarak bil'],
+  ['komsu', 'Komşu', 'Komşularından ili ya da ülkeyi bul'],
 ];
 const KOK = 'https://cenkerarin.github.io/gunluk/oyna/';
 const MAGAZA = 'https://apps.apple.com/tr/app/id6852010678';
