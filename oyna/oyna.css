@@ -7,3 +7,8 @@ p{margin:0}
 .dugme{display:block;width:100%;margin:32px 0 20px;padding:16px 24px;border-radius:16px;background:#FFF8EC;color:#4537A4;font-weight:700;text-decoration:none}
 .dugme:focus-visible{outline:3px solid #FFC15E;outline-offset:3px}
 .soluk{color:#D9D3F2;font-size:15px}
+.davet h1{font-size:28px;text-wrap:balance}
+.davet .adim{margin-bottom:20px}
+.eksik{display:none;margin-top:16px;padding:12px 16px;border:1px solid #FFC15E;border-radius:12px}
+.kodsuz .eksik{display:block}
+.kodsuz .adim{display:none}
